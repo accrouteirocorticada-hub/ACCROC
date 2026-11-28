@@ -91,7 +91,7 @@ Ao fim de 1 a 2 minutos, o site fica em `https://accrouteirocorticada-hub.github
 
 ### Domínio próprio (mais tarde)
 
-Quando o `accroc.eu.org` for aprovado (ou se se comprar um `.pt`):
+Quando o domínio `accrouteirocorticada.pt` estiver registado:
 1. **Settings → Pages → Custom domain** → escrever o domínio → Save.
 2. No DNS do domínio, criar um registo `CNAME` de `www` para `accrouteirocorticada-hub.github.io`. Para o domínio sem `www`, criar os registos `A` indicados na documentação do GitHub Pages.
 3. Ativar **Enforce HTTPS**.
