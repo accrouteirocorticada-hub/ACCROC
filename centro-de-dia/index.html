@@ -267,13 +267,14 @@
 
 
 </main>
-<dialog id="pedido-dialog" style="border: 0; border-radius: 20px; padding: 28px; width: calc(100% - 32px); max-width: 460px; color: #0D1B2E; background: #FFFFFF">
-<h2 id="pedido-titulo" style="margin: 0 0 16px; font-family: 'Source Serif 4', Georgia, serif; font-size: 24px">Pedido de informação</h2>
+<dialog id="pedido-dialog" style="border: 0; border-radius: 28px; padding: 36px; width: calc(100% - 32px); max-width: 520px; color: #0D1B2E; background: #F4F6FB; box-shadow: none">
+<h2 id="pedido-titulo" style="margin: 0 0 8px; font-family: 'Source Serif 4', Georgia, serif; font-size: 28px; font-weight: 700; line-height: 1.15">Pedido de informação</h2>
+<p style="margin: 0 0 18px; font-size: 15px; line-height: 1.6; color: #3A4658">Deixe o seu contacto e a equipa responde-lhe.</p>
 <form id="pedido-form" style="display: flex; flex-direction: column; gap: 14px">
-<label style="font-size: 14px; font-weight: 600">Nome *<input name="nome" type="text" required autocomplete="name" style="display: block; width: 100%; box-sizing: border-box; margin-top: 4px; padding: 10px 12px; border: 1px solid #C5CCDA; border-radius: 10px; font: inherit; font-size: 15px; font-weight: 400"></label>
-<label style="font-size: 14px; font-weight: 600">Email *<input name="email" type="email" required autocomplete="email" style="display: block; width: 100%; box-sizing: border-box; margin-top: 4px; padding: 10px 12px; border: 1px solid #C5CCDA; border-radius: 10px; font: inherit; font-size: 15px; font-weight: 400"></label>
-<label style="font-size: 14px; font-weight: 600">Telefone<input name="telefone" type="tel" autocomplete="tel" style="display: block; width: 100%; box-sizing: border-box; margin-top: 4px; padding: 10px 12px; border: 1px solid #C5CCDA; border-radius: 10px; font: inherit; font-size: 15px; font-weight: 400"></label>
-<label style="font-size: 14px; font-weight: 600">Mensagem<textarea id="pedido-mensagem" name="mensagem" rows="5" style="display: block; width: 100%; box-sizing: border-box; margin-top: 4px; padding: 10px 12px; border: 1px solid #C5CCDA; border-radius: 10px; font: inherit; font-size: 15px; font-weight: 400; resize: vertical"></textarea></label>
+<label style="font-size: 14px; font-weight: 600">Nome *<input name="nome" type="text" required autocomplete="name" style="display: block; width: 100%; box-sizing: border-box; margin-top: 4px; padding: 10px 12px; border: 1px solid #C5CCDA; border-radius: 12px; background: #FFFFFF; font: inherit; font-size: 15px; font-weight: 400"></label>
+<label style="font-size: 14px; font-weight: 600">Email *<input name="email" type="email" required autocomplete="email" style="display: block; width: 100%; box-sizing: border-box; margin-top: 4px; padding: 10px 12px; border: 1px solid #C5CCDA; border-radius: 12px; background: #FFFFFF; font: inherit; font-size: 15px; font-weight: 400"></label>
+<label style="font-size: 14px; font-weight: 600">Telefone<input name="telefone" type="tel" autocomplete="tel" style="display: block; width: 100%; box-sizing: border-box; margin-top: 4px; padding: 10px 12px; border: 1px solid #C5CCDA; border-radius: 12px; background: #FFFFFF; font: inherit; font-size: 15px; font-weight: 400"></label>
+<label style="font-size: 14px; font-weight: 600">Mensagem<textarea id="pedido-mensagem" name="mensagem" rows="5" style="display: block; width: 100%; box-sizing: border-box; margin-top: 4px; padding: 10px 12px; border: 1px solid #C5CCDA; border-radius: 12px; background: #FFFFFF; font: inherit; font-size: 15px; font-weight: 400; resize: vertical"></textarea></label>
 <div style="display: flex; justify-content: flex-end; gap: 10px; margin-top: 4px">
 <button type="button" data-fechar style="padding: 10px 18px; border: 1px solid #DDE3EE; border-radius: 10px; background: #FFFFFF; font: inherit; font-size: 15px; color: #0D1B2E; cursor: pointer">Cancelar</button>
 <button type="submit" style="padding: 10px 18px; border: 0; border-radius: 10px; background: #002E5D; font: inherit; font-size: 15px; font-weight: 600; color: #FFFFFF; cursor: pointer">Enviar</button>
