@@ -130,3 +130,29 @@
     });
   }
 })();
+
+/* Pedido de informação (Centro de Dia): janela com formulário */
+(function () {
+  var dlg = document.getElementById('pedido-dialog');
+  if (!dlg || !dlg.showModal) return;
+  var form = document.getElementById('pedido-form');
+  var titulo = document.getElementById('pedido-titulo');
+  var msg = document.getElementById('pedido-mensagem');
+  var servico = '';
+  document.querySelectorAll('[data-pedido]').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      servico = btn.getAttribute('data-pedido');
+      titulo.textContent = 'Pedido de informação: ' + servico;
+      msg.value = 'Boa tarde,\n\nGostaria de obter informações sobre ' + btn.getAttribute('data-frase') + '. Agradeço que me contactem.';
+      dlg.showModal();
+    });
+  });
+  dlg.querySelector('[data-fechar]').addEventListener('click', function () { dlg.close(); });
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    var v = function (n) { return form.elements[n].value.trim(); };
+    var corpo = msg.value + '\n\nNome: ' + v('nome') + '\nEmail: ' + v('email') + '\nTelefone: ' + (v('telefone') || '-');
+    location.href = 'mailto:centrodiaouteiro@sapo.pt?subject=' + encodeURIComponent('Pedido de informação - ' + servico) + '&body=' + encodeURIComponent(corpo);
+    dlg.close();
+  });
+})();
